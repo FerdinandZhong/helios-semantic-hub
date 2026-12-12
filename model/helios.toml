@@ -1,0 +1,11 @@
+data_dir = "helios-data"
+[connections.default]
+engine = "duckdb"
+path = "warehouse.duckdb"
+[llm]
+provider = "mistral"
+model = "mistral-medium-latest"
+timeout_seconds = 300
+[catalogs.default]
+catalog = "file"
+path = "inputs/glossary.json"

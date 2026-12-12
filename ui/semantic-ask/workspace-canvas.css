@@ -1,0 +1,32 @@
+/* Rules copied from the workspace app/src/pipeline.css (lines 2-4, 16-17, 147-172). Page rules are in app.css. */
+.pf-page { display: grid; gap: 14px; min-width: 0; }
+.pf-muted { color: var(--muted); font-size: 12px; margin: 0; }
+.pf-prose { margin: 4px 0 8px; line-height: 1.6; max-width: 70ch; }
+.pf-toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 14px; }
+.pf-toolbar .grow { flex: 1 1 260px; min-width: 0; }
+.pf-canvas { height: 68vh; min-height: 420px; background: white; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; min-width: 0; }
+.pf-node { background: white; border: 1px solid #cfd7e6; border-radius: 8px; padding: 8px 12px; height: 100%; box-sizing: border-box; display: grid; align-content: center; gap: 2px; font-size: 12px; }
+.pf-node.k-source { border-color: var(--accent); }
+.pf-node.k-concept { background: #fafbfd; }
+.pf-node.k-table { border-left: 3px solid var(--accent); }
+.pf-node.k-muted { border-style: dashed; color: var(--muted); }
+.pf-node.selected, .pf-table-node.selected { box-shadow: 0 0 0 2px var(--accent); }
+.pf-node-title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pf-node-meta { color: var(--muted); font-size: 11px; }
+.pf-table-node { background: white; border: 1px solid #cfd7e6; border-top: 3px solid var(--accent); border-radius: 8px; height: 100%; box-sizing: border-box; font-size: 13px; overflow: hidden; cursor: pointer; }
+.pf-table-node.documents { border-top-color: #b98a1d; }
+.pf-table-head { padding: 8px 12px; display: grid; gap: 2px; }
+.pf-table-head span { color: var(--muted); font-size: 12px; }
+.pf-table-head .pf-doc-mark { color: #7a5300; font-weight: 600; }
+.pf-table-fields { list-style: none; margin: 0; padding: 4px 0; border-top: 1px solid var(--line); }
+.pf-table-fields li { display: flex; justify-content: space-between; padding: 0 12px; height: 22px; align-items: center; white-space: nowrap; overflow: hidden; }
+.pf-table-fields li.system { color: var(--muted); font-style: italic; }
+.pf-table-fields em { font-style: normal; font-size: 10px; color: var(--accent); }
+.react-flow__edge-text { font-size: 10px; fill: #586275; }
+.react-flow__handle { opacity: 0; }
+.pf-side { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; max-height: 68vh; overflow: auto; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.pf-side h2 { margin: 0; font-size: 15px; }
+.pf-side-head { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.pf-plain { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 6px; }
+.pf-plain li strong { font-size: 12px; }
+.pf-plain li p { margin: 2px 0 0; }

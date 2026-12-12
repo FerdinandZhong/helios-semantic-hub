@@ -1,0 +1,11 @@
+[project]
+name = "helios-file-glossary"
+version = "0.0.1"
+description = "Demo stand-in Helios catalog plugin: glossary read from a JSON file"
+requires-python = ">=3.10"
+
+[project.entry-points."helios.catalogs"]
+file = "helios_file_glossary:FileGlossary"
+
+[tool.setuptools]
+py-modules = ["helios_file_glossary"]

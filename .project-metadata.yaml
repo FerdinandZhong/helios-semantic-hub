@@ -1,0 +1,52 @@
+name: Helios Semantic Hub
+description: >-
+  Semantic builder for structured data by Cloudera Applied AI. Shows a published Helios semantic
+  model (25 tables, 26 relationships, 28 metrics, synthetic sample data) as a canvas, plus an Ask box
+  where an LLM picks a metric and the Helios compiler, not the LLM, writes the SQL.
+author: Cloudera Applied AI
+specification_version: 1.0
+prototype_version: 1.0
+date: "2026-12-12"
+
+environment_variables:
+  MISTRAL_API_KEY:
+    default: ""
+    description: "Optional. Only needed for the live Ask questions. Without it the semantic model pages still work and the Ask box reports that no key is configured."
+    required: false
+
+runtimes:
+  - editor: JupyterLab
+    kernel: Python 3.11
+    edition: Standard
+
+tasks:
+  - type: run_session
+    name: Install Dependencies
+    script: amp/install.py
+    kernel: python3
+    short_summary: Install pinned Python packages and Helios 0.3.0
+    long_summary: Installs requirements.txt, the five Helios 0.3.0 packages from PyPI and the demo glossary plugin into the session Python.
+    cpu: 2
+    memory: 4
+    gpu: 0
+
+  - type: run_session
+    name: Smoke Test
+    script: amp/smoke_test.py
+    kernel: python3
+    short_summary: Load the bundled model and check it
+    long_summary: Loads the synthetic model store, checks 25 datasets and 26 relationships, confirms the page starts without an API key. Never calls an LLM.
+    cpu: 2
+    memory: 4
+    gpu: 0
+
+  - type: start_application
+    name: Helios Semantic Hub
+    subdomain: helios-semantic-hub
+    script: amp/start_app.py
+    kernel: python3
+    short_summary: Start the Helios Semantic Hub web page
+    long_summary: Serves the semantic model canvas and Ask page on CDSW_APP_PORT.
+    cpu: 2
+    memory: 4
+    gpu: 0

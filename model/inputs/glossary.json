@@ -1,0 +1,606 @@
+{
+ "glossaries": [
+  {
+   "guid": "demo-glossary",
+   "name": "Manufacturing business glossary (demo stand-in)",
+   "terms": [
+    {
+     "guid": "actual_cost",
+     "name": "Actual operation cost",
+     "shortDescription": "The actual manufacturing cost recorded for one routing operation.",
+     "assigned": [
+      "main.Production_WorkOrderRouting.ActualCost"
+     ]
+    },
+    {
+     "guid": "bill_of_materials",
+     "name": "Bill of materials",
+     "shortDescription": "The list of components needed to make an assembly, with the parent product, the component and the effective dates.",
+     "assigned": [
+      "main.Production_BillOfMaterials.BillOfMaterialsID"
+     ]
+    },
+    {
+     "guid": "component_quantity",
+     "name": "Component quantity per assembly",
+     "shortDescription": "The quantity of one component needed to create one unit of the parent assembly.",
+     "assigned": [
+      "main.Production_BillOfMaterials.PerAssemblyQty"
+     ]
+    },
+    {
+     "guid": "contact_person",
+     "name": "Contact person",
+     "shortDescription": "A person known to the company as an employee, an individual customer, or a store or vendor contact.",
+     "assigned": [
+      "main.Sales_Customer.PersonID",
+      "main.Person_Person.BusinessEntityID"
+     ]
+    },
+    {
+     "guid": "customer_identifier",
+     "name": "Customer account identifier",
+     "shortDescription": "A customer account key interpreted within the source system.",
+     "assigned": [
+      "main.Sales_Customer.CustomerID",
+      "main.Sales_Customer.AccountNumber",
+      "main.Sales_SalesOrderHeader.CustomerID"
+     ]
+    },
+    {
+     "guid": "customer_po_reference",
+     "name": "Customer purchase order reference",
+     "shortDescription": "The customer's own purchase order number quoted on a sales order.",
+     "assigned": [
+      "main.Sales_SalesOrderHeader.PurchaseOrderNumber"
+     ]
+    },
+    {
+     "guid": "delivery_promise",
+     "name": "Promised delivery date",
+     "shortDescription": "A date promised by a contract or amendment for delivery of a scoped order.",
+     "assigned": [
+      "main.Sales_SalesOrderHeader.DueDate"
+     ]
+    },
+    {
+     "guid": "document_approval_status",
+     "name": "Document approval status",
+     "shortDescription": "Whether a product document is pending approval, approved or obsolete.",
+     "assigned": [
+      "main.Production_Document.Status"
+     ]
+    },
+    {
+     "guid": "document_revision",
+     "name": "Document revision",
+     "shortDescription": "The revision number of a product document.",
+     "assigned": [
+      "main.Production_Document.Revision"
+     ]
+    },
+    {
+     "guid": "engineering_change",
+     "name": "Engineering change number",
+     "shortDescription": "The engineering change approval number recorded for a product document.",
+     "assigned": [
+      "main.Production_Document.ChangeNumber"
+     ]
+    },
+    {
+     "guid": "expected_receipt_date",
+     "name": "Expected receipt date",
+     "shortDescription": "The date a purchased product is expected to be received, as recorded on the purchase-order line.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.DueDate"
+     ]
+    },
+    {
+     "guid": "freight_charge",
+     "name": "Freight charge",
+     "shortDescription": "The shipping cost charged on an order, held at order level.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.Freight",
+      "main.Sales_SalesOrderHeader.Freight"
+     ]
+    },
+    {
+     "guid": "inventory_position",
+     "name": "Reported inventory quantity",
+     "shortDescription": "A source reports quantity at a product/location snapshot.",
+     "assigned": [
+      "main.Production_ProductInventory.Quantity"
+     ]
+    },
+    {
+     "guid": "line_discount",
+     "name": "Line discount",
+     "shortDescription": "The discount applied to a sales-order line. The source comment calls it a discount amount; the data holds values between 0 and 0.40.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.UnitPriceDiscount"
+     ]
+    },
+    {
+     "guid": "list_price",
+     "name": "List price",
+     "shortDescription": "The catalogue selling price of one unit of a product before any discount. The price charged is the unit price on the order line.",
+     "assigned": [
+      "main.Production_Product.ListPrice"
+     ]
+    },
+    {
+     "guid": "location",
+     "name": "Inventory or manufacturing location",
+     "shortDescription": "A place where inventory is stored or a work centre where a manufacturing operation is performed.",
+     "assigned": [
+      "main.Production_Location.LocationID",
+      "main.Production_Location.Name",
+      "main.Production_ProductInventory.LocationID",
+      "main.Production_WorkOrderRouting.LocationID"
+     ]
+    },
+    {
+     "guid": "make_or_buy",
+     "name": "Make or buy",
+     "shortDescription": "Whether a product is manufactured in-house or purchased.",
+     "assigned": [
+      "main.Production_Product.MakeFlag"
+     ]
+    },
+    {
+     "guid": "manufacturing_lead_time",
+     "name": "Days to manufacture",
+     "shortDescription": "The number of days required to manufacture a product, as held on the product master.",
+     "assigned": [
+      "main.Production_Product.DaysToManufacture"
+     ]
+    },
+    {
+     "guid": "maximum_order_quantity",
+     "name": "Maximum order quantity",
+     "shortDescription": "The largest quantity that should be ordered from a vendor for a product. The source comment conflicts with the column name; domain review is pending.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.MaxOrderQty"
+     ]
+    },
+    {
+     "guid": "minimum_order_quantity",
+     "name": "Minimum order quantity",
+     "shortDescription": "The smallest quantity that should be ordered from a vendor for a product. The source comment conflicts with the column name; domain review is pending.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.MinOrderQty"
+     ]
+    },
+    {
+     "guid": "on_order_quantity",
+     "name": "Quantity on order",
+     "shortDescription": "The quantity of a product currently on order with a vendor.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.OnOrderQty"
+     ]
+    },
+    {
+     "guid": "order_date",
+     "name": "Order date",
+     "shortDescription": "The date an order was created, for a sales order or a purchase order. It is not a due, ship or receipt date.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.OrderDate",
+      "main.Sales_SalesOrderHeader.OrderDate"
+     ]
+    },
+    {
+     "guid": "order_total",
+     "name": "Order total due",
+     "shortDescription": "The total amount due on an order, computed as subtotal plus tax plus freight.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.TotalDue",
+      "main.Sales_SalesOrderHeader.TotalDue"
+     ]
+    },
+    {
+     "guid": "ordered_quantity",
+     "name": "Sales ordered quantity",
+     "shortDescription": "Number of product units a customer ordered on a sales-order line. It is an order fact, not a contractual minimum and not proof of delivery.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.OrderQty"
+     ]
+    },
+    {
+     "guid": "planned_cost",
+     "name": "Planned operation cost",
+     "shortDescription": "The estimated manufacturing cost of one routing operation.",
+     "assigned": [
+      "main.Production_WorkOrderRouting.PlannedCost"
+     ]
+    },
+    {
+     "guid": "postal_address",
+     "name": "Postal address",
+     "shortDescription": "A street address used as the bill-to or ship-to address of a sales order.",
+     "assigned": [
+      "main.Person_Address.AddressID",
+      "main.Sales_SalesOrderHeader.BillToAddressID",
+      "main.Sales_SalesOrderHeader.ShipToAddressID"
+     ]
+    },
+    {
+     "guid": "preferred_supplier",
+     "name": "Preferred vendor status",
+     "shortDescription": "Whether a vendor is preferred over other vendors that supply the same product.",
+     "assigned": [
+      "main.Purchasing_Vendor.PreferredVendorStatus"
+     ]
+    },
+    {
+     "guid": "product",
+     "name": "Product",
+     "shortDescription": "An item that the company sells or uses to manufacture what it sells, named as on the product master.",
+     "assigned": [
+      "main.Production_Product.Name"
+     ]
+    },
+    {
+     "guid": "product_category",
+     "name": "Product category",
+     "shortDescription": "The top-level grouping of products, such as bikes or components.",
+     "assigned": [
+      "main.Production_ProductCategory.ProductCategoryID",
+      "main.Production_ProductCategory.Name",
+      "main.Production_ProductSubcategory.ProductCategoryID"
+     ]
+    },
+    {
+     "guid": "product_document",
+     "name": "Product document",
+     "shortDescription": "A maintenance, service or assembly document held for products.",
+     "assigned": [
+      "main.Production_Document.DocumentNode",
+      "main.Production_Document.Title",
+      "main.Production_ProductDocument.DocumentNode"
+     ]
+    },
+    {
+     "guid": "product_identifier",
+     "name": "Product identifier",
+     "shortDescription": "A product key interpreted within its source namespace.",
+     "assigned": [
+      "main.Production_BillOfMaterials.ProductAssemblyID",
+      "main.Production_BillOfMaterials.ComponentID",
+      "main.Production_Product.ProductID",
+      "main.Production_Product.ProductNumber",
+      "main.Production_ProductDocument.ProductID",
+      "main.Production_ProductInventory.ProductID",
+      "main.Purchasing_ProductVendor.ProductID",
+      "main.Purchasing_PurchaseOrderDetail.ProductID",
+      "main.Sales_SalesOrderDetail.ProductID",
+      "main.Production_WorkOrder.ProductID",
+      "main.Production_WorkOrderRouting.ProductID"
+     ]
+    },
+    {
+     "guid": "product_line",
+     "name": "Product line",
+     "shortDescription": "The product line code of a product. Road, mountain, touring or standard.",
+     "assigned": [
+      "main.Production_Product.ProductLine"
+     ]
+    },
+    {
+     "guid": "product_model",
+     "name": "Product model",
+     "shortDescription": "The model a product variant belongs to. Variants of one model differ by attributes such as size and color.",
+     "assigned": [
+      "main.Production_Product.ProductModelID",
+      "main.Production_ProductModel.ProductModelID",
+      "main.Production_ProductModel.Name"
+     ]
+    },
+    {
+     "guid": "product_subcategory",
+     "name": "Product subcategory",
+     "shortDescription": "The second-level grouping of products inside a product category.",
+     "assigned": [
+      "main.Production_Product.ProductSubcategoryID",
+      "main.Production_ProductSubcategory.ProductSubcategoryID",
+      "main.Production_ProductSubcategory.Name"
+     ]
+    },
+    {
+     "guid": "production_stocked_quantity",
+     "name": "Production quantity stocked",
+     "shortDescription": "The quantity from a work order that was put into inventory. Order quantity minus scrapped quantity.",
+     "assigned": [
+      "main.Production_WorkOrder.StockedQty"
+     ]
+    },
+    {
+     "guid": "production_volume",
+     "name": "Production requested units",
+     "shortDescription": "Total units requested on work orders for a product and period.",
+     "assigned": [
+      "main.Production_WorkOrder.OrderQty"
+     ]
+    },
+    {
+     "guid": "purchase_order",
+     "name": "Purchase order",
+     "shortDescription": "An order placed with a vendor for one or more products.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.PurchaseOrderID",
+      "main.Purchasing_PurchaseOrderHeader.PurchaseOrderID"
+     ]
+    },
+    {
+     "guid": "purchase_order_status",
+     "name": "Purchase order status",
+     "shortDescription": "The current state of a purchase order. Pending, approved, rejected or complete.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.Status"
+     ]
+    },
+    {
+     "guid": "purchase_ordered_quantity",
+     "name": "Purchase ordered quantity",
+     "shortDescription": "The quantity of a product ordered from a vendor on a purchase-order line. It is what was asked for, not what arrived.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.OrderQty"
+     ]
+    },
+    {
+     "guid": "received_quantity",
+     "name": "Received quantity",
+     "shortDescription": "The quantity actually received from the vendor on a purchase-order line, before inspection.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.ReceivedQty"
+     ]
+    },
+    {
+     "guid": "rejected_quantity",
+     "name": "Rejected quantity",
+     "shortDescription": "The part of the received quantity that was rejected during inspection.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.RejectedQty"
+     ]
+    },
+    {
+     "guid": "reorder_point",
+     "name": "Reorder point",
+     "shortDescription": "The inventory level that triggers a purchase order or a work order for a product.",
+     "assigned": [
+      "main.Production_Product.ReorderPoint"
+     ]
+    },
+    {
+     "guid": "reseller_store",
+     "name": "Reseller store",
+     "shortDescription": "A business customer that resells the company's products. The source calls it a store.",
+     "assigned": [
+      "main.Sales_Customer.StoreID",
+      "main.Sales_Store.BusinessEntityID",
+      "main.Sales_Store.Name"
+     ]
+    },
+    {
+     "guid": "resource_hours",
+     "name": "Actual resource hours",
+     "shortDescription": "The hours of resource recorded as actually used on one routing operation.",
+     "assigned": [
+      "main.Production_WorkOrderRouting.ActualResourceHrs"
+     ]
+    },
+    {
+     "guid": "revenue",
+     "name": "Sales line revenue",
+     "shortDescription": "Total monetary value of goods sold on sales-order lines.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.LineTotal"
+     ]
+    },
+    {
+     "guid": "routing_operation",
+     "name": "Routing operation",
+     "shortDescription": "One step in the manufacturing sequence of a work order, performed at one work centre.",
+     "assigned": [
+      "main.Production_WorkOrderRouting.OperationSequence"
+     ]
+    },
+    {
+     "guid": "safety_stock",
+     "name": "Safety stock level",
+     "shortDescription": "The minimum inventory quantity that should be kept for a product.",
+     "assigned": [
+      "main.Production_Product.SafetyStockLevel"
+     ]
+    },
+    {
+     "guid": "sales_channel",
+     "name": "Sales channel",
+     "shortDescription": "Whether a sales order was placed online by the customer or entered by a sales person.",
+     "assigned": [
+      "main.Sales_SalesOrderHeader.OnlineOrderFlag",
+      "main.Sales_SalesOrderHeader.SalesChannel"
+     ]
+    },
+    {
+     "guid": "sales_order",
+     "name": "Sales order",
+     "shortDescription": "A confirmed sales commitment with a due date and customer assignment.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.SalesOrderID",
+      "main.Sales_SalesOrderHeader.SalesOrderID",
+      "main.Sales_SalesOrderHeader.SalesOrderNumber"
+     ]
+    },
+    {
+     "guid": "sales_order_status",
+     "name": "Sales order status",
+     "shortDescription": "The current processing state of a sales order, from in process to shipped or cancelled.",
+     "assigned": [
+      "main.Sales_SalesOrderHeader.Status"
+     ]
+    },
+    {
+     "guid": "sales_territory",
+     "name": "Sales territory",
+     "shortDescription": "The sales region a customer or a sale is assigned to. Only the territory key is in this pack.",
+     "assigned": [
+      "main.Sales_Customer.TerritoryID",
+      "main.Sales_SalesOrderHeader.TerritoryID"
+     ]
+    },
+    {
+     "guid": "scrap_quality_context",
+     "name": "Reported production scrap",
+     "shortDescription": "A source reports scrapped quantity for a product/work order.",
+     "assigned": [
+      "main.Production_WorkOrder.ScrappedQty"
+     ]
+    },
+    {
+     "guid": "scrap_reason",
+     "name": "Scrap reason",
+     "shortDescription": "The recorded reason why a manufactured quantity was scrapped.",
+     "assigned": [
+      "main.Production_ScrapReason.ScrapReasonID",
+      "main.Production_ScrapReason.Name",
+      "main.Production_WorkOrder.ScrapReasonID"
+     ]
+    },
+    {
+     "guid": "ship_method",
+     "name": "Shipping method",
+     "shortDescription": "The shipping company or service used to move an order.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.ShipMethodID",
+      "main.Sales_SalesOrderHeader.ShipMethodID",
+      "main.Purchasing_ShipMethod.ShipMethodID",
+      "main.Purchasing_ShipMethod.Name"
+     ]
+    },
+    {
+     "guid": "shipment_date",
+     "name": "Shipment date",
+     "shortDescription": "The date a sales order was shipped to the customer. Shipment does not prove delivery or acceptance.",
+     "assigned": [
+      "main.Sales_SalesOrderHeader.ShipDate"
+     ]
+    },
+    {
+     "guid": "standard_cost",
+     "name": "Standard cost",
+     "shortDescription": "The standard internal cost of one unit of a product. It is not a selling price or a vendor price.",
+     "assigned": [
+      "main.Production_Product.StandardCost"
+     ]
+    },
+    {
+     "guid": "stocked_quantity",
+     "name": "Stocked quantity",
+     "shortDescription": "The quantity accepted into inventory from a purchase-order line. Received quantity minus rejected quantity.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderDetail.StockedQty"
+     ]
+    },
+    {
+     "guid": "supplier",
+     "name": "Supplier",
+     "shortDescription": "A company from which parts or other goods are purchased. The source calls it a vendor.",
+     "assigned": [
+      "main.Purchasing_Vendor.Name"
+     ]
+    },
+    {
+     "guid": "supplier_identifier",
+     "name": "Supplier identifier",
+     "shortDescription": "An AdventureWorks vendor business-entity key in its declared source namespace.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.BusinessEntityID",
+      "main.Purchasing_PurchaseOrderHeader.VendorID",
+      "main.Purchasing_Vendor.BusinessEntityID",
+      "main.Purchasing_Vendor.AccountNumber"
+     ]
+    },
+    {
+     "guid": "supplier_lead_time",
+     "name": "Average supplier lead time",
+     "shortDescription": "The average number of days between placing an order with a vendor and receiving the product. It is a recorded average, not a promise.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.AverageLeadTime"
+     ]
+    },
+    {
+     "guid": "supplier_unit_price",
+     "name": "Supplier unit price",
+     "shortDescription": "The vendor's selling price for one unit of a product, on a purchase-order line or as the vendor's usual price.",
+     "assigned": [
+      "main.Purchasing_ProductVendor.StandardPrice",
+      "main.Purchasing_PurchaseOrderDetail.UnitPrice"
+     ]
+    },
+    {
+     "guid": "tax_amount",
+     "name": "Tax amount",
+     "shortDescription": "The tax charged on an order, held at order level.",
+     "assigned": [
+      "main.Purchasing_PurchaseOrderHeader.TaxAmt",
+      "main.Sales_SalesOrderHeader.TaxAmt"
+     ]
+    },
+    {
+     "guid": "tracking_number",
+     "name": "Carrier tracking number",
+     "shortDescription": "The shipment tracking number supplied by the shipper for a sales-order line.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.CarrierTrackingNumber"
+     ]
+    },
+    {
+     "guid": "unit_of_measure",
+     "name": "Unit of measure",
+     "shortDescription": "The unit in which a quantity, size or weight is expressed, held as a three-character code.",
+     "assigned": [
+      "main.Production_BillOfMaterials.UnitMeasureCode",
+      "main.Production_Product.SizeUnitMeasureCode",
+      "main.Production_Product.WeightUnitMeasureCode",
+      "main.Purchasing_ProductVendor.UnitMeasureCode",
+      "main.Production_UnitMeasure.UnitMeasureCode",
+      "main.Production_UnitMeasure.Name"
+     ]
+    },
+    {
+     "guid": "unit_price",
+     "name": "Unit price",
+     "shortDescription": "Monetary value charged per unit on a sales-order line before discount.",
+     "assigned": [
+      "main.Sales_SalesOrderDetail.UnitPrice"
+     ]
+    },
+    {
+     "guid": "vendor_credit_rating",
+     "name": "Vendor credit rating",
+     "shortDescription": "The credit standing of a vendor on a five-step scale. It does not rate delivery or quality performance.",
+     "assigned": [
+      "main.Purchasing_Vendor.CreditRating"
+     ]
+    },
+    {
+     "guid": "work_order",
+     "name": "Work order",
+     "shortDescription": "A production order to build a quantity of one product, with start, end and due dates.",
+     "assigned": [
+      "main.Production_WorkOrder.WorkOrderID",
+      "main.Production_WorkOrderRouting.WorkOrderID"
+     ]
+    },
+    {
+     "guid": "work_order_due_date",
+     "name": "Work order due date",
+     "shortDescription": "The date a work order is due to be finished. It is a production due date, not a customer delivery date.",
+     "assigned": [
+      "main.Production_WorkOrder.DueDate"
+     ]
+    }
+   ]
+  }
+ ]
+}

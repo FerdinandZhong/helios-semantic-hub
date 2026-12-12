@@ -1,0 +1,19 @@
+{
+  "model_id": "manufacturing",
+  "run_id": "20261203T034440Z",
+  "published_at": "2026-12-03T03:55:22.308410+00:00",
+  "published_by": "demo-reviewer-agent",
+  "datasets": 25,
+  "relationships": 26,
+  "metrics": 28,
+  "review": {
+    "run_id": "20261203T034440Z",
+    "reviewed_at": "2026-12-03T03:55:22.205539+00:00",
+    "reviewed_by": "demo-reviewer-agent"
+  },
+  "revision_id": "f193434ef11fb52337127ddebee79693fdd76a2ace61793f8ddfe7b43d70a583",
+  "sha256": "f193434ef11fb52337127ddebee79693fdd76a2ace61793f8ddfe7b43d70a583",
+  "ossie_version": "0.2.0.dev0",
+  "size_bytes": 150260,
+  "path": "models/manufacturing/revisions/f193434ef11fb52337127ddebee79693fdd76a2ace61793f8ddfe7b43d70a583/semantic.ossie.yaml"
+}

@@ -1,0 +1,12 @@
+.venv/
+venv/
+.ui-build/
+traces/
+runs/
+proposed/
+__pycache__/
+*.egg-info/
+.DS_Store
+.env
+*.mp4
+tokens/

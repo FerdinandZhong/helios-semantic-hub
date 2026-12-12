@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic model · Quick ask</title>
+<link rel="icon" href="cloudera-favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="v1-style.css">
+<link rel="stylesheet" href="canvas.css">
+<link rel="stylesheet" href="workspace-canvas.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" data-i18n-attr="aria-label:navAria">
+    <a class="brand" href="/" aria-label="Cloudera"><img class="brand-logo" src="cloudera-logo.png" alt="Cloudera" width="5132" height="626"></a>
+    <div class="status-line ready"><span class="connection-dot"></span><span data-i18n="statusLocal"></span></div>
+    <nav data-i18n-attr="aria-label:stepsAria">
+      <a class="nav-item active" href="/" aria-current="page"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><rect x="14" y="4" width="7" height="6" rx="1"/><path d="M10 7h4M17.5 10v4M10 7v10h4"/></svg></span><span class="nav-text"><span data-i18n="navMain"></span><span class="step-state" style="display:block;font-size:11px;opacity:.85" data-i18n="navSub"></span></span><span class="nav-count">1</span></a>
+    </nav>
+    <p class="sa-rail-note" data-i18n="railNote"></p>
+  </aside>
+  <main>
+    <div class="breadcrumb"><a href="/" data-i18n="crumbLayer"></a><span>/</span><strong>manufacturing</strong><span>/</span><strong data-i18n="navSub"></strong></div>
+    <div class="page sa-page">
+      <header class="sa-head">
+        <div>
+          <h1 data-i18n="pageTitle"></h1>
+          <p class="sa-sub" data-i18n="subtitle"></p>
+        </div>
+        <div class="sa-headr">
+          <div class="sa-lang" role="group" data-i18n-attr="aria-label:langAria"><a data-lang="en" href="?lang=en" lang="en">English</a><span aria-hidden="true">/</span><a data-lang="zh" href="?lang=zh" lang="zh">中文</a></div>
+          <span class="sa-chip" data-i18n-attr="title:chipTitle"><span class="connection-dot ok"></span><span data-i18n="chip"></span></span>
+        </div>
+      </header>
+      <div class="sa-grid">
+        <section class="sa-left" data-i18n-attr="aria-label:canvasAria">
+          <div class="sa-toolbar">
+            <span class="pf-muted grow" id="counts" data-i18n="loading"></span>
+            <span class="sa-legend" data-i18n-attr="aria-label:legendAria"><i class="sw fact"></i><span data-i18n="kind_fact"></span><i class="sw dim"></i><span data-i18n="kind_dimension"></span><i class="sw bridge"></i><span data-i18n="kind_bridge"></span></span>
+            <button type="button" class="button secondary small" id="fold" data-i18n="fold"></button>
+          </div>
+          <div class="sa-stage">
+            <div id="canvas" class="sa-canvas-host"></div>
+            <aside class="sa-inspector" id="inspector" hidden></aside>
+            <div class="sa-pathbar" id="pathbar" hidden></div>
+          </div>
+        </section>
+        <section class="sa-right" data-i18n-attr="aria-label:askAria">
+          <div class="sa-right-head">
+            <h2 data-i18n="askTitle"></h2>
+            <span class="pf-muted" data-i18n="askHint"></span>
+          </div>
+          <div class="sa-ask">
+            <div class="sa-presets" id="presets"></div>
+            <div class="sa-box">
+              <textarea id="q" rows="1" data-i18n-attr="placeholder:placeholder;aria-label:qAria"></textarea>
+              <div class="sa-box-row">
+                <label class="sa-toggle" data-i18n-attr="title:runTitle"><input type="checkbox" id="run"><span class="knob"></span><span data-i18n="runLabel"></span></label>
+                <button type="button" class="primary" id="go" data-i18n="go"></button>
+              </div>
+            </div>
+          </div>
+          <div class="sa-body" id="body"></div>
+          <div class="sa-foot">
+            <details class="sa-notes">
+              <summary data-i18n="notesSummary"></summary>
+              <ul>
+                <li data-i18n="noteTranslate"></li>
+                <li data-i18n="noteAI"></li>
+                <li data-i18n="noteData"></li>
+              </ul>
+            </details>
+            <p class="sa-next" data-i18n="next"></p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="sa-drawer-scrim" id="scrim" hidden></div>
+<aside class="sa-drawer" id="drawer" hidden data-i18n-attr="aria-label:drawerAria"></aside>
+<script src="i18n.js"></script>
+<script src="canvas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
