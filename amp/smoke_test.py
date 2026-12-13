@@ -7,7 +7,9 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+# AMP tasks run as notebook cells, where __file__ is undefined: fall back to the project directory.
+ROOT = (Path(__file__).resolve().parent.parent if "__file__" in globals()
+        else Path(os.environ.get("CDSW_PROJECT_HOME", os.getcwd())).resolve())
 sys.path.insert(0, str(ROOT / "scripts"))
 os.environ.pop("MISTRAL_API_KEY", None)
 os.environ.setdefault("HUB_TRACE_DIR", tempfile.mkdtemp(prefix="hub-trace-"))
